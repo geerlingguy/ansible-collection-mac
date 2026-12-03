@@ -52,7 +52,6 @@
 - name: Ensure Homebrew is installed.
   git:
     repo: "{{ homebrew_repo }}"
-    version: master
     dest: "{{ homebrew_install_path }}"
     update: false
     depth: 1
